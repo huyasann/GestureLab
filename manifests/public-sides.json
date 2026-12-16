@@ -1,0 +1,22 @@
+[
+  {
+    "file": "assets/side/left_hands.jpg",
+    "url": "https://storage.googleapis.com/mediapipe-assets/left_hands.jpg",
+    "sha256": "240c082e80128ff1ca8a83ce645e2ba4d8bc30f0967b7991cf5fa375bab489e1"
+  },
+  {
+    "file": "assets/side/right_hands.jpg",
+    "url": "https://storage.googleapis.com/mediapipe-assets/right_hands.jpg",
+    "sha256": "4b5134daa4cb60465535239535f9f74c2842aba3aa5fd30bf04ef5678f93d87f"
+  },
+  {
+    "file": "assets/side/left_hands_rotated.jpg",
+    "url": "https://storage.googleapis.com/mediapipe-assets/left_hands_rotated.jpg",
+    "sha256": "b3bdf692f0d54b86c8b67e6d1286dd0078fbe6e9dfcd507b187e3bd8b398c0f9"
+  },
+  {
+    "file": "assets/side/right_hands_rotated.jpg",
+    "url": "https://storage.googleapis.com/mediapipe-assets/right_hands_rotated.jpg",
+    "sha256": "8609c6202bca43a99bbf23fa8e687e49fa525e89481152e4c0987f46d60d7931"
+  }
+]

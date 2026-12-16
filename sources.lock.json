@@ -1,0 +1,172 @@
+{
+  "repos": [
+    {
+      "repo": "chen-si-cs/AnyHand",
+      "sha": "87498753443b2b1834e128ee25fc220df9cf4059"
+    },
+    {
+      "repo": "hukenovs/hagrid",
+      "sha": "1f2ff7b2a6e648ad50328e565428bb1130cced01"
+    },
+    {
+      "repo": "geopavlakos/hamer",
+      "sha": "3a01849f4148352e9260b69bf28b65d1671a4905"
+    },
+    {
+      "repo": "google-ai-edge/mediapipe-samples",
+      "sha": "9d5b76870246b6bc575d63b6e30589182e3443b5"
+    },
+    {
+      "repo": "open-mmlab/mmpose",
+      "sha": "759b39c13fea6ba094afc1fa932f51dc1b11cbf9"
+    },
+    {
+      "repo": "Tau-J/rtmlib",
+      "sha": "5ea82df885d6f2a66923f1de2d15c799af0ed732"
+    },
+    {
+      "repo": "b-arac/rtmpose3d",
+      "sha": "f86467ca6894b3b687963afd97823696cfcbd475"
+    },
+    {
+      "repo": "facebookresearch/sapiens",
+      "sha": "2cb07227a740cf09896309ea3a3b8fa44429865c"
+    },
+    {
+      "repo": "facebookresearch/sapiens2",
+      "sha": "7e5bae88456ac418ff0e58e74106c9fe192055d4"
+    },
+    {
+      "repo": "rolpotamias/WiLoR",
+      "sha": "fcb911312a38fa8badd30d9656a167485d61b8f9"
+    },
+    {
+      "repo": "warmshao/WiLoR-mini",
+      "sha": "ebec42f94c389070cdd7dda6fd1bf0b4a659c960"
+    },
+    {
+      "repo": "chrismuntean/YOLO11n-pose-hands",
+      "sha": "f83e8b6262992bb5121e743691928a3a7cd83c09"
+    },
+    {
+      "repo": "pollen-robotics/AmazingHand",
+      "sha": "31bfc548270a306829c7a3acdad19f643f53f618",
+      "branch": "Amazing-Hand-Enhanced"
+    },
+    {
+      "repo": "pollen-robotics/AmazingHand",
+      "sha": "eb78a9dfa67b1cbba288a021eb21d2b939508b18",
+      "branch": "AH-Enhanced-Demo"
+    }
+  ],
+  "files": [
+    {
+      "file": "models/gesture_recognizer.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task",
+      "bytes": 8373440,
+      "sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482"
+    },
+    {
+      "file": "models/hand_landmarker.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+      "bytes": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+    },
+    {
+      "file": "assets/thumbs_up.jpg",
+      "url": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/thumbs_up.jpg",
+      "bytes": 28894,
+      "sha256": "2aee0e3a69ba5f0d3287597e61d265f4f3ac2a44ccec198dddd2639b0c8ef7ba"
+    },
+    {
+      "file": "assets/pointing_up.jpg",
+      "url": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/pointing_up.jpg",
+      "bytes": 36757,
+      "sha256": "f4a701316b63dd8fa56e622f2b3042766369ccc189f0d89513f803cd985b993b"
+    },
+    {
+      "file": "assets/victory.jpg",
+      "url": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/victory.jpg",
+      "bytes": 19125,
+      "sha256": "6ac265f3ace6a6c4ac4a9079b63fcce4ab6517272afb1e430857f55ef324fde6"
+    },
+    {
+      "file": "assets/thumbs_down.jpg",
+      "url": "https://storage.googleapis.com/mediapipe-tasks/gesture_recognizer/thumbs_down.jpg",
+      "bytes": 46651,
+      "sha256": "080b589bf3b91ba10cc6c03645be3b5b491a8ca8c8f7d65b5f32c563ae266af9"
+    },
+    {
+      "file": "models/hand_det.onnx",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmdet_nano_8xb32-300e_hand-267f9c8f.zip",
+      "bytes": 4010667,
+      "sha256": "568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2"
+    },
+    {
+      "file": "models/hand_pose.onnx",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-m_simcc-hand5_pt-aic-coco_210e-256x256-74fb594_20230320.zip",
+      "bytes": 55080248,
+      "sha256": "39e858936bca0f94c09847d4e70b68a51d6c0adac61f36b457fcadb54621cd29"
+    },
+    {
+      "file": "models/person_det.onnx",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/yolox_tiny_8xb8-300e_humanart-6f3252f9.zip",
+      "bytes": 20283006,
+      "sha256": "ceb11c07298f95c50d7c5abeb906d03340c85f23aa79e3e66966e7fb6c307250"
+    },
+    {
+      "file": "models/rtmw.onnx",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmw/onnx_sdk/rtmw-dw-l-m_simcc-cocktail14_270e-256x192_20231122.zip",
+      "bytes": 128976616,
+      "sha256": "68db326c5c6f3273456f803eae0faf5440478369f2c3ee67258d2f36512e8d76"
+    },
+    {
+      "file": "assets/pose.jpg",
+      "url": "https://storage.googleapis.com/mediapipe-assets/pose.jpg",
+      "bytes": 44100,
+      "sha256": "c8a830ed683c0276d713dd5aeda28f415f10cd6291972084a40d0d8b934ed62b"
+    },
+    {
+      "file": "models/rtmw3d.onnx",
+      "url": "https://huggingface.co/Soykaf/RTMW3D-x/resolve/a4f0d54c52ee44ee4e1dda1936d714490c6234d2/onnx/rtmw3d-x_8xb64_cocktail14-384x288-b0a0eab7_20240626.onnx",
+      "bytes": 369330857,
+      "sha256": "4a289c0e99d47eb595e99679d9d4a2d1def1b4241f9adcbafba44b9ff585ebcd"
+    },
+    {
+      "file": "models/hand_yolo.pt",
+      "url": "https://raw.githubusercontent.com/chrismuntean/YOLO11n-pose-hands/bda894403f378d2a298d2f88ae9d5ed6d4e9f8e3/runs/pose/train/weights/best.pt",
+      "bytes": 6250305,
+      "sha256": "e60bb8d9a25d61c4b8238c84afe07453fc7daa8f0adfe98d14a58ff2f08c4af3"
+    },
+    {
+      "file": "models/MobileNetV3_small.pth",
+      "url": "https://rndml-team-cv.obs.ru-moscow-1.hc.sbercloud.ru/datasets/hagrid_v2/models/MobileNetV3_small.pth",
+      "bytes": 12618532,
+      "sha256": "3881eb1a2c3d1e8e8bccb413363991f96641899425a9b2cfc99c1c3d83128082"
+    },
+    {
+      "file": "models/sapiens.pth",
+      "url": "https://huggingface.co/facebook/sapiens-pose-0.3b/resolve/e087df1cc7edff8b0e07054246234f8c3a9f36ff/sapiens_0.3b_goliath_best_goliath_AP_573.pth",
+      "bytes": 1318910185,
+      "sha256": "7b65f896508346f8b8fa7f82449082fcf801c811b8b122cf9fc446f6125a4ec0"
+    },
+    {
+      "file": "models/enhanced_workspace.npz",
+      "url": "local:python reach_v2.py",
+      "bytes": 12600,
+      "sha256": "0524b44038727ef6f482f8ce25a7085026aa49de320a9423a0ab8286c30a9e0e"
+    },
+    {
+      "file": "models/rtmdet_m_8xb32-100e_coco-obj365-person-235e8209.pth",
+      "url": "https://huggingface.co/rbarac/rtmpose3d/resolve/1333f57d90dc9222a9989c93c5b8d924d813b347/rtmdet_m_8xb32-100e_coco-obj365-person-235e8209.pth",
+      "bytes": 99021988,
+      "sha256": "235e820939cb2ff33c505441e71f7e9532958c281636a963c6829d100867aed9"
+    },
+    {
+      "file": "models/rtmw3d-l_8xb64_cocktail14-384x288-794dbc78_20240626.pth",
+      "url": "https://huggingface.co/rbarac/rtmpose3d/resolve/1333f57d90dc9222a9989c93c5b8d924d813b347/rtmw3d-l_8xb64_cocktail14-384x288-794dbc78_20240626.pth",
+      "bytes": 230771611,
+      "sha256": "794dbc78b04a43d81781f8ab0eba5b24f3dd5d71aaf6ae253940424159fb81ed"
+    }
+  ]
+}

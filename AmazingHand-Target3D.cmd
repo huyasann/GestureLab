@@ -1,0 +1,9 @@
+@echo off
+cd /d "%~dp0"
+set PYTHONUTF8=1
+set OMP_NUM_THREADS=2
+set OPENBLAS_NUM_THREADS=1
+set YOLO_CONFIG_DIR=%~dp0.yolo
+set YOLO_OFFLINE=true
+".venv\Scripts\python.exe" target_orbit.py %*
+if errorlevel 1 pause
