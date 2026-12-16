@@ -4,7 +4,7 @@ from pathlib import Path, PurePosixPath
 from hashlib import sha256,sha1
 from urllib.request import Request,urlopen
 from urllib.parse import urlparse
-import argparse, json, ssl, zipfile, tempfile, sys, subprocess
+import argparse, json, ssl, zipfile, tempfile, sys, subprocess, time
 ROOT=Path(__file__).resolve().parent
 COMMIT='eb78a9dfa67b1cbba288a021eb21d2b939508b18'
 UP='https://raw.githubusercontent.com/pollen-robotics/AmazingHand/'+COMMIT+'/'
@@ -45,7 +45,13 @@ def atomic(dst,b):
 def download(item):
     dst,url,want,algo=item
     if check(dst,want,algo):return
-    b=get(url,220_000_000 if url.endswith('.zip') else 24_000_000)
+    for attempt in range(3):
+        try:
+            b=get(url,220_000_000 if url.endswith('.zip') else 24_000_000)
+            break
+        except (OSError,TimeoutError):
+            if attempt==2:raise
+            time.sleep(1.5*(attempt+1))
     if url.endswith('.zip'):
         import io
         with zipfile.ZipFile(io.BytesIO(b)) as z:
