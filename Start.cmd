@@ -5,5 +5,5 @@ set OMP_NUM_THREADS=2
 set OPENBLAS_NUM_THREADS=1
 set YOLO_CONFIG_DIR=%~dp0.yolo
 set YOLO_OFFLINE=true
-".venv\Scripts\python.exe" app.py
+".venv\Scripts\python.exe" launch.py app
 if errorlevel 1 pause
